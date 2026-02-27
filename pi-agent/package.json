@@ -1,0 +1,10 @@
+{
+  "name": "bookmark-planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "plan": "node --env-file=.env src/bookmark-planner.mjs",
+    "serve": "node --env-file=.env src/server.mjs"
+  }
+}

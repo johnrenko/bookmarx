@@ -1,0 +1,4 @@
+.env
+plans/
+.data/
+node_modules/
